@@ -1,0 +1,1 @@
+import{n as e}from"./cake-slice-CiMKYe8E.js";var t=e(`check`,[[`path`,{d:`M20 6 9 17l-5-5`,key:`1gmf2c`}]]);export{t};
